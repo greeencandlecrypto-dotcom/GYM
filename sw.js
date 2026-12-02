@@ -1,5 +1,5 @@
 /* GYM offline cache: fresh app on online launch, cached app offline. */
-var V = "gym-v8-workout";
+var V = "gym-v9-reps";
 var SCOPE = new URL(self.registration.scope);
 var INDEX = new URL("index.html", SCOPE).href;
 var ASSETS = ["index.html","manifest.webmanifest","icon-192.png","icon-512.png","apple-touch-icon.png"];
